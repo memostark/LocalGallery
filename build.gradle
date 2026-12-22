@@ -1,9 +1,9 @@
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 
 buildscript {
-    ext.kotlin_version = '2.4.21'
+    ext.kotlin_version = '2.5.0'
     ext.nav_version = '2.9.6'
-    ext.dagger_version = "2.60"
+    ext.dagger_version = "2.61"
     repositories {
         google()
         mavenCentral()
